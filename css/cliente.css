@@ -58,3 +58,15 @@
         .appointment-card {
             border-left: 5px solid var(--gold);
         }
+
+        .btn-editar {
+    background-color: transparent;
+    border: 1px solid var(--gold-dark);
+    color: var(--gold-dark);
+    font-weight: 600;
+    }
+
+    .btn-editar:hover {
+    background-color: var(--gold-dark);
+    color: #000;
+    }

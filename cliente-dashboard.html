@@ -113,20 +113,58 @@
 
     <!-- MODAL DE CONFIRMAÇÃO -->
     <div class="modal fade" id="successModal" tabindex="-1">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content">
-                <div class="modal-body text-center p-5">
-                    <div class="mb-4">
-                        <i class="fas fa-check-circle fa-5x gold-text"></i>
-                    </div>
-                    <h3 class="fw-bold">Agendamento Confirmado!</h3>
-                    <p id="modal-details" class="text-muted"></p>
-                    <button onclick="closeModal()" class="btn btn-gold px-5 mt-3">Fechar</button>
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-body text-center p-5">
+                <div class="mb-4">
+                    <i class="fas fa-check-circle fa-5x gold-text"></i>
                 </div>
+                <h3 class="fw-bold">Agendamento Confirmado!</h3>
+                <p id="modal-details" class="text-muted"></p>
+                <button onclick="closeModal()" class="btn btn-gold px-5 mt-3">Fechar</button>
             </div>
         </div>
     </div>
+</div>
 
+  <div class="modal fade" id="editModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Editar agendamento</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row g-3">
+                    <div class="col-12">
+                        <label class="form-label fw-medium" for="edit-service">Serviço</label>
+                        <select id="edit-service" class="form-select"></select>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label fw-medium" for="edit-professional">Profissional</label>
+                        <select id="edit-professional" class="form-select"></select>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label fw-medium" for="edit-date">Data</label>
+                        <input type="date" id="edit-date" class="form-control">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label fw-medium" for="edit-time">Horário</label>
+                        <select id="edit-time" class="form-select"></select>
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label fw-medium" for="edit-telefone">Telefone</label>
+                        <input type="tel" id="edit-telefone" class="form-control">
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancelar</button>
+                <button type="button" class="btn btn-gold" onclick="salvarEdicao()">Salvar alterações</button>
+            </div>
+        </div>
+    </div>
+</div>
    <script type="module" src="js/firebase-config.js"></script>
 <script type="module" src="js/cliente.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
