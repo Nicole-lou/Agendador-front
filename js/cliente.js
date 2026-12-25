@@ -44,8 +44,9 @@ onAuthStateChanged(auth, async (user) => {
         window.location.href = 'index-login.html';
         return;
     }
- 
+
     currentUser = user;
+    user.getIdToken().then(t => console.log(t));   // linha temporária
     exibirUsuario(user);
     preencherNomeCliente(user);
     carregarAgendamentos();
